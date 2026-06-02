@@ -21,7 +21,7 @@ export const Header: React.FC = () => {
   return (
     <header className="header">
       <Link to="/">
-        <img src="img/Logo-white.svg" alt="logo" className="header__logo" />
+        <img src="img/logo-white.svg" alt="logo" className="header__logo" />
       </Link>
 
       <nav className="header__nav">
